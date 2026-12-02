@@ -1,0 +1,6 @@
+{
+  "name": "Simplificador de Teoría de Conjuntos",
+  "description": "Motor simbólico paso a paso para simplificar expresiones de álgebra de conjuntos con AST, algoritmo Quine-McCluskey, diagramas de Venn interactivos y tablas de pertenencia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
