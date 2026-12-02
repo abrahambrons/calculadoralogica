@@ -19,8 +19,8 @@ Aplicación web educativa e interactiva para simplificar expresiones simbólicas
 Requisitos: **Node.js 20+** y `npm`.
 
 ```bash
-# 1. Instalar dependencias
-npm install
+# 1. Instalar dependencias (el archivo .npmrc ya incluye legacy-peer-deps=true)
+npm install --legacy-peer-deps
 
 # 2. Iniciar servidor de desarrollo
 npm run dev
